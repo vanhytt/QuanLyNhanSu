@@ -261,7 +261,7 @@ public class TabPhongBan extends JPanel {
                             rs.getString("ma_nv"),
                             rs.getString("ho_ten"),
                             rs.getString("ma_pb"),
-                            rs.getDouble("luong_co_ban")
+                            String.format("%.0f", rs.getDouble("luong_co_ban"))
                     });
                 }
             }

@@ -109,7 +109,7 @@ public class TabNhanVien extends JPanel {
                row.add(rs.getString("ma_nv"));
                row.add(rs.getString("ho_ten"));
                row.add(rs.getString("ma_pb"));
-               row.add(rs.getBigDecimal("luong_co_ban"));
+               row.add(String.format("%.0f", rs.getDouble("luong_co_ban")));
                tableModel.addRow(row);
            }
        } catch (SQLException e) {
